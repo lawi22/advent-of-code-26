@@ -1,0 +1,8 @@
+out/
+inputs/*
+!inputs/.gitkeep
+.aoc-session
+.idea/
+*.iml
+.vscode/
+.DS_Store

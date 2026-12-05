@@ -3,6 +3,7 @@ package aoc;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
@@ -21,7 +22,7 @@ public final class Utils {
     }
 
     public static List<String> lines(String input) {
-        return input.lines().toList();
+        return new ArrayList<>(input.lines().toList());
     }
 
     public static char[][] grid(String input) {
